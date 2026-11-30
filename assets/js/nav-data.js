@@ -65,6 +65,18 @@ window.NAV_DATA = [
         desc: { zh: '极速下载、无广告的百度网盘服务', en: 'Ad-free, high-speed personal cloud storage' },
         url: 'https://pan.baidu.com/youth/pan/main',
         logo: 'assets/images/logos/baiduyouth.png'
+      },
+      {
+        title: 'Google Developer Program',
+        desc: { zh: 'Google 开发者权益与云/AI 额度管理中心', en: 'Google Developer Program benefits & credits hub' },
+        url: 'https://me.developers.google.com/benefits',
+        logo: 'assets/images/logos/googledev.png'
+      },
+      {
+        title: { zh: 'TeleAgent 星辰超级智能体', en: 'TeleAgent' },
+        desc: { zh: '中国电信人工智能研究院推出的办公超级智能体', en: 'TeleAI office & task-execution AI agent' },
+        url: 'https://agent.teleai.com.cn/teleagent',
+        logo: 'assets/images/logos/teleagent.png'
       }
     ]
   },
