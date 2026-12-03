@@ -319,6 +319,18 @@ window.NAV_DATA = [
         desc: { zh: '非盈利性工具索引网站，收录各类纯净无捆绑的装机工具', en: 'Clean, bundle-free Windows setup software index' },
         url: 'https://tool.pc.wiki/',
         logo: 'assets/images/logos/ldtools.svg'
+      },
+      {
+        title: 'Microsoft Update Catalog',
+        desc: { zh: '微软官方 Windows 更新补丁、驱动程序与热修复包离线下载目录', en: 'Official Microsoft repository for Windows updates, drivers, and hotfixes' },
+        url: 'https://www.catalog.update.microsoft.com/home.aspx',
+        logo: 'assets/images/logos/microsoft-update.svg'
+      },
+      {
+        title: 'Microsoft Activation Scripts (MAS)',
+        desc: { zh: '开源 Windows 与 Office 激活脚本，支持 HWID、Ohook、TSforge 等方式', en: 'Open-source Windows & Office activator featuring HWID, Ohook & TSforge' },
+        url: 'https://massgrave.dev/',
+        logo: 'assets/images/logos/massgrave.png'
       }
     ]
   }
