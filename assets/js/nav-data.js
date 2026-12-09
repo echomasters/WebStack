@@ -77,6 +77,12 @@ window.NAV_DATA = [
         desc: { zh: '中国电信人工智能研究院推出的办公超级智能体', en: 'TeleAI office & task-execution AI agent' },
         url: 'https://agent.teleai.com.cn/teleagent',
         logo: 'assets/images/logos/teleagent.png'
+      },
+      {
+        title: { zh: 'LD士多', en: 'LD Store' },
+        desc: { zh: 'LinuxDo站点积分兑换中心', en: 'LinuxDo community points redemption center' },
+        url: 'https://ldcstore.com/',
+        logo: 'assets/images/logos/ldcstore.png'
       }
     ]
   },
@@ -206,6 +212,12 @@ window.NAV_DATA = [
         desc: { zh: 'NotebookLM 笔记本', en: 'AI-grounded research & audio notebook' },
         url: 'https://notebooklm.google.com/',
         logo: 'assets/images/logos/notebooklm.png'
+      },
+      {
+        title: 'Try NVIDIA NIM APIs',
+        desc: { zh: 'NVIDIA NIM 模型推理 API 体验平台', en: 'NVIDIA NIM model inference API playground' },
+        url: 'https://build.nvidia.com/',
+        logo: 'assets/images/logos/nvidia.png'
       }
     ]
   },
