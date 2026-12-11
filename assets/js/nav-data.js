@@ -368,6 +368,13 @@ window.NAV_DATA = [
     id: 'learning',
     icon: 'book',
     name: { zh: '学习资料', en: 'Learning' },
-    items: []
+    items: [
+      {
+        title: { zh: '青书学堂', en: 'Qingshu Academy' },
+        desc: { zh: '江西理工大学高等学历继续教育学生学习平台', en: 'JXUST continuing education online learning portal' },
+        url: 'https://degree.qingshuxuetang.com/jxust/Student/Home',
+        logo: 'assets/images/logos/qingshuxuetang.ico'
+      }
+    ]
   }
 ];
