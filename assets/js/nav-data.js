@@ -3,7 +3,7 @@
  * Edit this file to add, update, or reorder categories and site entries.
  *
  * - category.id: stable URL-safe slug for anchor links & scrollspy
- * - category.icon: inline SVG icon key (star, globe, trending, sparkles, compass, wrench, server, play, monitor)
+ * - category.icon: inline SVG icon key (star, globe, trending, sparkles, compass, wrench, server, play, monitor, book)
  * - title / desc / name: supports either a plain string or { zh: "...", en: "..." }
  */
 window.NAV_DATA = [
@@ -181,6 +181,12 @@ window.NAV_DATA = [
         desc: { zh: '段永平投资问答录与商业思考', en: 'Q&A archive on value investing & business' },
         url: 'https://duan.ayaseeri.com/',
         logo: 'assets/images/logos/dadaozonggang.svg'
+      },
+      {
+        title: { zh: 'Google 财经', en: 'Google Finance' },
+        desc: { zh: '股市价格、实时行情和商业资讯', en: 'Stock prices, real-time quotes & business news' },
+        url: 'https://www.google.com/finance/beta/',
+        logo: 'assets/images/logos/googlefinance.png'
       }
     ]
   },
@@ -218,6 +224,18 @@ window.NAV_DATA = [
         desc: { zh: 'NVIDIA NIM 模型推理 API 体验平台', en: 'NVIDIA NIM model inference API playground' },
         url: 'https://build.nvidia.com/',
         logo: 'assets/images/logos/nvidia.png'
+      },
+      {
+        title: 'Learn with Google AI Studio',
+        desc: { zh: 'Google AI Studio 官方学习与开发指南', en: 'Google AI Studio official learning & developer guides' },
+        url: 'https://aistudio.google.com/learn',
+        logo: 'assets/images/logos/aistudio.png'
+      },
+      {
+        title: { zh: '码道CodeArts', en: 'Huawei CodeArts' },
+        desc: { zh: '华为云 AI 智能研发对话工作台', en: 'Huawei Cloud AI software engineering assistant' },
+        url: 'https://devcloud.cn-north-4.huaweicloud.com/chat/home?sessionId=ff7566ad-0e79-4ac8-91f3-23ef2ff64035',
+        logo: 'assets/images/logos/codearts.svg'
       }
     ]
   },
@@ -345,5 +363,11 @@ window.NAV_DATA = [
         logo: 'assets/images/logos/massgrave.png'
       }
     ]
+  },
+  {
+    id: 'learning',
+    icon: 'book',
+    name: { zh: '学习资料', en: 'Learning' },
+    items: []
   }
 ];
